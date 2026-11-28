@@ -1,0 +1,84 @@
+
+.experience {
+  padding: 45px 5%;
+  text-align: center;
+  background: #fff8f0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.experience h1 {
+  font-size: 38px;
+  color: #704b3a;
+}
+
+.experience h1 span {
+  color: #c98b76;
+}
+
+.subtitle {
+  color: #8b7770;
+  margin-bottom: 35px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  width: 210px;
+  padding: 22px 18px;
+  border-radius: 18px;
+  border: 1px solid #f0dfd3;
+  box-shadow: 0 5px 18px #ddc8b855;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px #c98b7655;
+}
+
+.card img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e7c49d;
+}
+
+.card h2 {
+  color: #704b3a;
+  font-size: 17px;
+}
+
+.stars {
+  color: #e9b83f;
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.stars span {
+  color: #ddd6cf;
+}
+
+.card p {
+  color: #766761;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 500px) {
+  .experience h1 {
+    font-size: 30px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 280px;
+  }
+}

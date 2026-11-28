@@ -1,0 +1,35 @@
+.login {
+  text-align: center;
+  background: #202020;
+  color: white;
+  padding: 30px;
+  max-width: 400px;
+  margin: 40px auto;
+  border: 2px solid goldenrod;
+  border-radius: 12px;
+}
+
+.login h1 {
+  color: goldenrod;
+}
+
+.login input {
+  display: block;
+  width: 90%;
+  padding: 10px;
+  margin: 12px auto;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+
+.login button {
+  background: goldenrod;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login button:hover {
+  background: gold;
+}
